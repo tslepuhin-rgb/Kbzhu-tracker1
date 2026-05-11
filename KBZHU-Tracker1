@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial KBZHU tracker"
+git branch -M main
+git remote add origin https://github.com/tslepuhin-rgb/kbzhu-tracker.git
+git push -u origin main
